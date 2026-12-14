@@ -40,8 +40,12 @@ With only three features, the model explains about half of the price changes. Ad
 ## How to run
 
 ```bash
-pip install pandas numpy scikit-learn matplotlib seaborn notebook
+pip install -r requirements.txt
 jupyter notebook PRODIGY_WD_01.ipynb
 ```
 
 Run the notebook from this folder so it can find `train.csv`.
+
+## License
+
+[MIT](LICENSE)
